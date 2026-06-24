@@ -1,5 +1,21 @@
 import "./style.css";
 import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
+
+gsap.to(".box", {
+  x: 800,
+  rotation: 360,
+  duration: 3,
+  scrollTrigger: {
+    trigger: ".box",
+    start: "top center",
+    end: "top 20%",
+    scrub: true,
+    markers: true,
+  },
+});
 
 // gsap.to('.box', {
 //   delay:0.6,
@@ -61,13 +77,13 @@ import gsap from "gsap";
 // stagger is use for the delay between the animation of multiple elements
 // it is an object ofgsap which has a property from and each
 
-gsap.from("h1 span", {
-  yPercent: 100,
-  opacity: 0,
-  duration: 1.4,
-  ease: "expo.out",
-  stagger: {
-    each: 0.08,
-    from: "center",
-  },
-});
+// gsap.from("h1 span", {
+//   yPercent: 100,
+//   opacity: 0,
+//   duration: 1.4,
+//   ease: "expo.out",
+//   stagger: {
+//     each: 0.08,
+//     from: "center",
+//   },
+// });

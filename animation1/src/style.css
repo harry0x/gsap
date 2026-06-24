@@ -1,9 +1,30 @@
-/* .box {
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(10, 10, 10);
+  overflow-x: hidden;
+}
+
+.spacer {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 3rem;
+  font-family: sans-serif;
+}
+
+.box {
   background-color: orangered;
   width: 250px;
   height: 250px;
-} */
-
+}
+/* 
 body {
   display: flex;
   align-items: center;
@@ -23,4 +44,4 @@ span {
   display: inline-block;
   color: red;
   font-size: 10rem;
-}
+} */
