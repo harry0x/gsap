@@ -1,54 +1,48 @@
-# GSAP Animation Practice
+# 🎞️ GSAP: Animation Practice with Vite
 
-This repository contains practice projects and experiments for learning and mastering **GSAP (GreenSock Animation Platform)** with modern web tooling (Vite, HTML, CSS, JavaScript).
+A practice repo for learning GSAP (GreenSock Animation Platform). The current experiment, `animation1`, animates a box on scroll using the ScrollTrigger plugin, with the earlier tween exercises kept as commented notes in the code.
 
----
+![GSAP](https://img.shields.io/badge/GSAP-3-88CE02?logo=greensock&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)
 
-## 📂 Repository Structure
+## ✨ Experiments
 
-*   **`animation1/`**: A Vite-powered project demonstrating foundational GSAP concepts:
-    *   Basic tween methods (`gsap.to`, `gsap.from`, `gsap.fromTo`, `gsap.set`).
-    *   Easing functions (e.g., `power2.inOut`, `back.inOut`).
-    *   Repeats and yoyo behavior.
-    *   GSAP event callbacks (e.g., `onStart`).
+| Folder | What it shows |
+|---|---|
+| `animation1/` | Scroll-scrubbed animation: a box moves 800px and rotates 360 degrees as you scroll (`ScrollTrigger` with `scrub` and debug markers) |
+| `animation1/src/main.js` (commented notes) | `gsap.to`, `gsap.from`, `gsap.fromTo`, `gsap.set`, easing such as `power2.inOut` and `back.inOut`, repeat and yoyo, and callbacks like `onStart` |
 
----
+## 🛠 Tech Stack
 
-## 🚀 Getting Started
+| Part | Used |
+|---|---|
+| Animation | GSAP 3 with ScrollTrigger |
+| Tooling | Vite |
+| Markup and style | HTML, CSS, JavaScript (ES modules) |
 
-To run any of the practice projects locally, follow these steps:
+## 📁 Project Structure
 
-### Prerequisites
-Make sure you have [Node.js](https://nodejs.org/) installed.
-
-### Installation
-1. Clone the repository (if you haven't already):
-   ```bash
-   git clone https://github.com/harry0x/gsap.git
-   cd gsap
-   ```
-
-2. Navigate to the project directory (e.g., `animation1`):
-   ```bash
-   cd animation1
-   ```
-
-3. Install the dependencies:
-   ```bash
-   npm install
-   ```
-
-### Running the Development Server
-Start the local Vite development server:
-```bash
-npm run dev
+```
+gsap/
+└── animation1/
+    ├── index.html
+    ├── package.json
+    └── src/
+        ├── main.js      # GSAP code
+        └── style.css
 ```
 
-The app will be available at the URL displayed in your terminal (typically `http://localhost:5173`).
+## 🚀 Run Locally
 
----
+```bash
+cd animation1
+npm install
+npm run dev       # start dev server
+npm run build
+npm run preview
+```
 
-## 🛠 Technologies Used
-*   [GSAP](https://greensock.com/gsap/) - Core animation library
-*   [Vite](https://vite.dev/) - Next-generation frontend tooling
-*   HTML5 / CSS3 / JavaScript (ES6+)
+## 👤 Developer
+
+**Hari Krishan** ([@harry0x](https://github.com/harry0x)), Full-Stack Developer
