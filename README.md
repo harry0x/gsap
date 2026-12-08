@@ -6,6 +6,8 @@ A practice repo for learning GSAP (GreenSock Animation Platform). The current ex
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)
 
+🌐 **Live demo:** https://harry0x.github.io/gsap/
+
 ## ✨ Experiments
 
 | Folder | What it shows |
@@ -25,6 +27,7 @@ A practice repo for learning GSAP (GreenSock Animation Platform). The current ex
 
 ```
 gsap/
+├── .github/workflows/deploy.yml   # GitHub Pages deploy
 └── animation1/
     ├── index.html
     ├── package.json
@@ -42,6 +45,10 @@ npm run dev       # start dev server
 npm run build
 npm run preview
 ```
+
+## 🌐 Deployment
+
+Every push to `main` builds `animation1` and deploys it to **GitHub Pages** through `.github/workflows/deploy.yml` (built with `--base=/gsap/`).
 
 ## 👤 Developer
 
